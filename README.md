@@ -52,7 +52,13 @@ python greensquaredb.py --graph LOGIN select 1987
 ```
 
 Any real activity on that account in a table's year corrupts the table. The checksum usually notices.
-Writing to a real graph and reading it back has not been tested yet.
+
+There is a live example on [@greensquaredb](https://github.com/greensquaredb)'s profile.
+This reads the graph only, never the repo:
+
+```sh
+python greensquaredb.py --graph greensquaredb select 1987
+```
 
 ## Tests
 
