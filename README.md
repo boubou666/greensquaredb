@@ -1,7 +1,7 @@
 # GreenSquareDB 🟩
 
 A key/value database that stores data as **the number of times an imaginary developer committed each day**.
-The commits are empty. The files are empty. Only the overtime is real.
+The commits are empty. There are no files. Only the overtime is real.
 
 Please do not use this for anything.
 

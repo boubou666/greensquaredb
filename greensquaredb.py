@@ -77,7 +77,7 @@ class GitStore:
         self.git("rev-parse", "--git-dir")
 
     def git(self, *args, stdin=None, check=True):
-        result = subprocess.run(["git", "-C", self.repo, *args], input=stdin, capture_output=True)
+        result = subprocess.run(["git", "-c", "core.longpaths=true", "-C", self.repo, *args], input=stdin, capture_output=True)
         if check and result.returncode:
             raise DBError(result.stderr.decode(errors="replace").strip())
         return result.stdout.decode(errors="replace").strip()
